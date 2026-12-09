@@ -1,3 +1,5 @@
+Assignment
+
 TensorFlow Sequential API
 Build an image classification model using the TensorFlow Sequential API on the Fashion MNIST dataset.
 
