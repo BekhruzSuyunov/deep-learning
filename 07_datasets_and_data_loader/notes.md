@@ -1,0 +1,1 @@
+Cross Entropy expects labels numbered from 0. 
